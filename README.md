@@ -66,4 +66,4 @@ This is an independent, personal project. It is **not affiliated with, endorsed 
 Product and model names appear only to identify the tools that were used or evaluated, as recorded at the time of the runs.
 
 ## Cite
-See [CITATION.cff](CITATION.cff). Planned repository: https://github.com/MiryamLeal/geospatial-agent-benchmark (initial version v0.1.0). Licenses: [LICENSE](LICENSE) (MIT: code, tests, tooling, solutions) and [LICENSE-DATA.md](LICENSE-DATA.md) (CC BY 4.0: data, results, figures, spec and documentation; it assigns every top-level path to one license).
+See [CITATION.cff](CITATION.cff). Repository: https://github.com/MiryamLeal/geospatial-agent-benchmark (release v0.1.0, 2026-12-06). Licenses: [LICENSE](LICENSE) (MIT: code, tests, tooling, solutions) and [LICENSE-DATA.md](LICENSE-DATA.md) (CC BY 4.0: data, results, figures, spec and documentation; it assigns every top-level path to one license).

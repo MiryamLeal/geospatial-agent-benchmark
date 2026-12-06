@@ -2,9 +2,10 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/). Scoring criterion versions are tracked separately from release versions.
 
-## [0.1.0] — initial version, not yet released (https://github.com/MiryamLeal/geospatial-agent-benchmark)
+## [0.1.0] — 2026-12-06 (https://github.com/MiryamLeal/geospatial-agent-benchmark/releases/tag/v0.1.0)
 
 ### Added
+- Public release v0.1.0: provenance and rights declaration confirmed by the author (see `PROVENANCE.md`); repository made public.
 - English documentation (README, methodology, rubric, limitations, results, reproduction, new-experiments, sensitivity analysis) and Spanish versions.
 - `benchmark/sensitivity.py`: complementary **L1-alt** evaluation of repaired polygons (official scores unchanged).
 - `tools/verify_published_results.py` (re-runs A–G and compares with the published record), `tools/build_report.py` (tables, CSV, SVG figures), `tools/audit_repo.py` (privacy/secret audit).

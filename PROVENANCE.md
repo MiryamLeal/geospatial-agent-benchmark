@@ -12,7 +12,7 @@ This project was developed with substantial assistance from AI systems, and some
 | **Claude** (Anthropic; incl. Claude Code) | Assisted with design, implementation, analysis and documentation of the benchmark and its tooling; the **public-release preparation** (anonymization, path parametrization, tests, figures, documentation, privacy audit) was carried out with Claude Code (Claude Sonnet 5.5) under the author's direction. |
 | **Codex** (OpenAI) | Assisted with implementation work; also an evaluated agent (configurations C, D, E, G). |
 
-Design decisions, criteria and conclusions were made under the author's direction; her final review of this release text is pending.
+Design decisions, criteria and conclusions were made under the author's direction; the author reviewed and approved this text for the v0.1.0 release.
 Claude and Codex product families appear both as builders and as evaluated agents; ChatGPT, which helped define the criteria, is not among the evaluated agents. Treat the design and scoring as author-directed, AI-assisted work that merits independent review (see [docs/limitations.md](docs/limitations.md), item 19).
 
 ## Origin of each part
@@ -30,12 +30,14 @@ No third-party source code, datasets or fonts are included. The harness and solu
 ## Nature of the project and rights status
 **The author states that this is a personal, independent project, carried out outside any organization** (no employer, institution or client is involved or has commissioned it). This statement is hers; it cannot be verified from the repository contents.
 
-Reservations that remain, and that this repository does not and cannot resolve:
+**Declaration for release v0.1.0 (2026-12-06).** The author confirms that the project is personal and independent; that, to the best of her knowledge, she has the right to distribute its content; that she accepts the MIT license (code, tests, tooling, solutions) and the CC BY 4.0 license (data, results, figures, specification, documentation); and that she authorizes its publication as open source.
+
+The declaration is made in good faith and **to the best of the author's knowledge**; it is not a legal opinion and no warranty is given. Legal reservations that remain, and that this repository does not and cannot resolve:
 1. **AI-generated content.** The `solutions/agents/` code and parts of the tooling and text were produced with or by AI systems. The AI providers' terms on ownership and use of outputs, and the (uncertain, jurisdiction-dependent) copyright status of AI-generated content, have not been independently verified. The MIT and CC BY 4.0 notices are the author's declaration and do not guarantee exclusive rights over such content.
 2. **Third-party rights.** Beyond the author's statement above, no warranty is given that third parties hold no rights, and nobody has audited the training provenance of AI-generated code. No third-party code, data or documentation was knowingly incorporated.
 3. **Trademarks.** Product and company names belong to their owners; this project is not affiliated with OpenAI or Anthropic (see `README.md`).
 
-Final confirmation of rights and licenses by the author is still pending; until then, do not treat the license declaration as final.
+The software and data are provided "as is" without warranty, as stated in the licenses. Anyone reusing AI-generated parts should assess those reservations for their own jurisdiction and use.
 
 ## Licenses
 Code, tests, tooling and the archived solutions: MIT. Data, results, figures, specification and documentation: CC BY 4.0. `LICENSE-DATA.md` assigns every top-level path to one license and embeds the unmodified CC BY 4.0 legal text.
@@ -51,5 +53,5 @@ Retained: scores, timings, timestamps (UTC), token counts, model/effort labels, 
 
 ### Resumen (español)
 La autoría y la dirección del proyecto son de **Miryam Jael Leal Ponce**. ChatGPT colaboró en el diseño experimental, la definición de los criterios de evaluación, el análisis comparativo, la revisión metodológica y la planificación de la publicación; Claude (incl. Claude Code) y Codex colaboraron en implementación, análisis y documentación, y además son agentes evaluados. Las soluciones A–G las escribieron los agentes evaluados y se archivan sin modificar.
-La autora declara que es un proyecto **personal e independiente, ajeno a cualquier organización**. Se mantienen reservas sobre los derechos de terceros y sobre el estatus del contenido generado por IA (términos de los proveedores y titularidad no verificados). MIT para el código y CC BY 4.0 para datos, resultados, especificación y documentación; la confirmación final de derechos sigue pendiente. El proyecto no está afiliado a OpenAI ni a Anthropic.
+La autora declara que es un proyecto **personal e independiente, ajeno a cualquier organización**. Se mantienen reservas sobre los derechos de terceros y sobre el estatus del contenido generado por IA (términos de los proveedores y titularidad no verificados). MIT para el código y CC BY 4.0 para datos, resultados, especificación y documentación; La autora confirma, de buena fe y hasta donde alcanza su conocimiento, que tiene derecho a distribuir el contenido y autoriza su publicación como código abierto (versión v0.1.0, 2026-12-06); no es un dictamen legal ni una garantía. El proyecto no está afiliado a OpenAI ni a Anthropic.
 Los resultados originales se conservan sin identificadores de sesión ni rutas locales.

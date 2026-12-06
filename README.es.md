@@ -43,4 +43,4 @@ Es un proyecto personal e independiente. **No está afiliado, respaldado ni patr
 Los nombres de productos y modelos se usan solo para identificar las herramientas utilizadas o evaluadas, tal como se registraron en las ejecuciones.
 
 ## Licencias
-Código: MIT ([LICENSE](LICENSE)). Datos, resultados, figuras, especificación y documentación: CC BY 4.0 ([LICENSE-DATA.md](LICENSE-DATA.md), que asigna cada ruta a una licencia). Cita: [CITATION.cff](CITATION.cff). Repositorio previsto: https://github.com/MiryamLeal/geospatial-agent-benchmark (versión inicial v0.1.0).
+Código: MIT ([LICENSE](LICENSE)). Datos, resultados, figuras, especificación y documentación: CC BY 4.0 ([LICENSE-DATA.md](LICENSE-DATA.md), que asigna cada ruta a una licencia). Cita: [CITATION.cff](CITATION.cff). Repositorio: https://github.com/MiryamLeal/geospatial-agent-benchmark (versión v0.1.0, 2026-12-06).
