@@ -22,6 +22,8 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 SELF = pathlib.Path(__file__).resolve()
 SKIP_DIRS = {".git", "build"}
 MAX_BYTES = 3_000_000
+# Generic CI/service account names are ordinary English words ("runner") and would only cause false positives.
+GENERIC_ACCOUNTS = {"runner", "runneradmin", "user", "ubuntu", "admin", "builder", "vsts", "github", "circleci", "jenkins", "build", "ci"}
 PUBLIC_HANDLES = ("miryamleal",)  # intended public repository owner (see CITATION.cff)
 HEX64_OK_DIRS = ("results", "data")      # SHA-256 digests are legitimate content here
 HEX64_OK_FILES = {"docs/results-tables.md"}
@@ -99,7 +101,8 @@ def scan(root):
         for handle in PUBLIC_HANDLES:  # the author's intended public GitHub handle may contain the account name
             scrubbed = scrubbed.replace(handle.encode(), b"")
         for name in account:
-            if len(name) >= 3 and name.lower().encode() in scrubbed:
+            if len(name) >= 3 and name.lower() not in GENERIC_ACCOUNTS and re.search(
+                    rb"\b" + re.escape(name.lower().encode()) + rb"\b", scrubbed):
                 findings.append((rel, 0, "local-account-name"))
         hex_ok = rel.startswith(HEX64_OK_DIRS) or rel in HEX64_OK_FILES
         for lineno, line in enumerate(text.splitlines(), 1):

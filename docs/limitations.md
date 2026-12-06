@@ -23,6 +23,8 @@ Read together with `results/original/LIMITATIONS.md` (original, Spanish, L1–L3
 10. **Contamination of future models** by this public repository is possible and cannot be measured here.
 
 ## C. Measurement
+10b. **Cross-platform byte identity of areas.** Byte-identical outputs are guaranteed only on the platform of the original runs. On other operating systems `areas_ha.json` of runs C, D, E and G can differ in the last digits (math-library differences) while scores are unchanged; verification therefore has an exact and a strictly bounded numerical level (see [reproducing.md](reproducing.md)). The byte-identity criterion of block F is evaluated by the harness on a single machine and is unaffected.
+
 11. **Tokens are API usage, not subscription quota or cost.** Codex does not report cache writes (`unavailable`), so totals are not
     comparable across Claude and Codex; Claude does not report reasoning separately.
 12. **Token and timing provenance is private** (see [token-metrics.md](token-metrics.md)) (local session logs). Delegation links for D, E and G were established manually by thread id and exact token

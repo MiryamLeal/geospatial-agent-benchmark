@@ -5,7 +5,7 @@
 Benchmark **exploratorio** que compara configuraciones de agentes de programación con IA (agentes individuales y parejas coordinador → desarrollador) en una tarea
 geoespacial controlada: validar polígonos, asignar 10.000 puntos a polígonos con **semántica exacta de borde**, calcular superficies de igual área, exportar GeoJSON, escribir pruebas y producir salidas idénticas byte a byte.
 Conviene distinguir dos tipos de reproducibilidad:
-- **Reproducible aquí — la evaluación de las soluciones archivadas:** datos, verdad de referencia, puntuador y arnés están en el repositorio (solo biblioteca estándar); cualquiera puede regenerarlos y volver a puntuar A–G hasta obtener las puntuaciones publicadas (`make verify`).
+- **Reproducible aquí — la evaluación de las soluciones archivadas:** datos, verdad de referencia, puntuador y arnés están en el repositorio (solo biblioteca estándar); cualquiera puede regenerarlos y volver a puntuar A–G hasta obtener las puntuaciones publicadas (`make verify`). Las salidas son idénticas byte a byte en la plataforma original; en otras, solo `areas_ha.json` puede diferir en las últimas cifras y se comprueba con una tolerancia numérica estricta ([detalles](docs/es/reproducir.md)).
 - **No reproducible — las sesiones originales de los agentes:** dependen de servicios propietarios y no deterministas, con versiones de modelo que cambian; las sesiones, sus duraciones y sus tokens no pueden recrearse ni verificarse de forma independiente desde este repositorio.
 
 ![Puntuaciones](figures/scores.svg)

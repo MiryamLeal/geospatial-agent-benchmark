@@ -38,6 +38,18 @@ class PrivacyAuditTests(unittest.TestCase):
             for category in ("absolute-user-path", "email", "uuid", "secret-pattern", "sensitive-filename"):
                 self.assertIn(category, found)
 
+    def test_generic_ci_account_names_are_not_false_positives_but_real_names_are_detected(self):
+        import getpass
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            (root / "a.md").write_text("the test runner starts here\n")
+            with mock.patch.object(getpass, "getuser", return_value="runner"):
+                self.assertEqual(audit.scan(root), [])
+            (root / "a.md").write_text("owner " + "jane" + "doe wrote this\n")
+            with mock.patch.object(getpass, "getuser", return_value="jane" + "doe"):
+                self.assertIn("local-account-name", {c for _, _, c in audit.scan(root)})
+
     def test_fixtures_contain_only_ids_and_geometry(self):
         self.assertEqual(audit.fixture_schema_problems(ROOT), [])
 
