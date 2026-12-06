@@ -5,7 +5,7 @@
 An **exploratory benchmark** that compares AI coding-agent configurations — single agents and coordinator → developer pairs — on one
 controlled geospatial engineering task: validate polygons, assign 10,000 points to polygons with **exact boundary semantics**, compute equal-area
 surfaces, export GeoJSON, write tests, and be byte-reproducible. Two kinds of reproducibility must be distinguished:
-- **Reproducible here — the evaluation of the archived solutions:** the data, the ground truth, the scorer and the harness are in this repository (Python standard library only); anyone can regenerate them and re-score solutions A–G to the published scores (`make verify`).
+- **Reproducible here — the evaluation of the archived solutions:** the data, the ground truth, the scorer and the harness are in this repository (Python standard library only); anyone can regenerate them and re-score solutions A–G to the published scores (`make verify`). Output files are byte-identical on the original platform; on other platforms only `areas_ha.json` may differ in its last digits and is checked with a strict numerical tolerance ([details](docs/reproducing.md)).
 - **Not reproducible — the original agent sessions:** the development runs depend on proprietary, non-deterministic services and model versions that change; the sessions, their durations and their token counts cannot be re-created or independently verified from this repository.
 
 ![Total scores](figures/scores.svg)

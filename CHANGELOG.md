@@ -12,6 +12,12 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Scoring criterion versi
 - CITATION.cff, CONTRIBUTING.md, SECURITY.md, PROVENANCE.md, CI workflow (hardened: pinned action SHAs, read-only token), Makefile.
 - Licenses: MIT (code), CC BY 4.0 (data, results, docs).
 
+### Fixed — cross-platform reproducibility verification
+- `tools/verify_published_results.py` now reports every output file and check (exact / numeric / different) and can fail with `--require-exact`.
+- Two levels: exact SHA-256 equivalence, and numerical equivalence **only for `areas_ha.json`** (relative tolerance 1e-9, `benchmark/area_equivalence.py`), with all other files, assignments and scores still exact.
+- Added `results/golden/areas/` (archived areas, digests equal to the published ones) and `tools/make_golden_areas.py`.
+- Cause (CI on Linux vs macOS runs): libm differences in the last digits of areas written unrounded by C, D, E and G. Scores were unaffected. Historical results, hashes and the seven solutions are unchanged.
+
 ### Added (final adjustments)
 - `docs/token-metrics.md` (+ES): token counts documented as historical observations with limited independent verification.
 - English "Note for English readers" header and glossary on every historical Spanish document in `results/original/`.

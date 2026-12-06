@@ -27,7 +27,7 @@
 ## Measured quantities and their provenance
 | Quantity | Source | Reproducible by a third party? |
 | --- | --- | --- |
-| Scores, correctness, tests, reproducibility, dependency label | harness on archived solutions | **Yes** (`make verify`) |
+| Scores, correctness, tests, reproducibility, dependency label | harness on archived solutions | **Yes** (`make verify`; output bytes exact on the original platform, numerically equivalent for `areas_ha.json` elsewhere — see [reproducing.md](reproducing.md)) |
 | `run.sh` time and ratio to baseline | harness on the evaluator's machine | Qualitatively; absolute values are machine-specific |
 | Development time | timestamps of agent sessions | No (agent runs are non-deterministic and use proprietary models) |
 | Token counts | historical observations: usage records read from local agent session logs by a private tool (not released) — see [token-metrics.md](token-metrics.md) | **Not currently** — raw logs are not published; values are reported as recorded and independent verification is limited |
