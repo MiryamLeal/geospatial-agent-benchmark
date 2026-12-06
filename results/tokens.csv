@@ -1,0 +1,14 @@
+scenario,role,model,uncached_input,cache_read,cache_write,output,reasoning_of_output
+A,single,claude-haiku-5-5,28,662159,50486,24621,
+B,single,claude-sonnet-5-5,14,196003,31423,8539,
+C,developer,gpt-6-sol,10941,151424,unavailable,3511,72
+D,coordinator,claude-haiku-5-5,12,160654,28967,3341,
+D,forwarder,claude-sonnet-5-5,4,7247,10787,866,
+D,developer,gpt-6-sol,7908,97408,unavailable,3385,95
+E,coordinator,claude-haiku-5-5,12,161728,29428,3321,
+E,forwarder,claude-sonnet-5-5,4,10867,7464,1050,
+E,developer,gpt-6.2-sol,26225,117120,unavailable,4844,350
+F,single,claude-opus-5-5,32,752057,50417,23389,
+G,coordinator,claude-opus-5-5,18,245477,32373,3676,
+G,forwarder,claude-sonnet-5-5,4,7008,11010,773,
+G,developer,gpt-6.2-sol,16101,242048,unavailable,5307,342

@@ -1,0 +1,132 @@
+{
+  "criterion": "L1-alt",
+  "repairable_polygons": [
+    "poly-062",
+    "poly-080"
+  ],
+  "not_repairable_invalid": [
+    "poly-029",
+    "poly-031",
+    "poly-063",
+    "poly-090"
+  ],
+  "repair": "append first position to close the ring",
+  "reference_for_repaired": {
+    "poly-062": {
+      "area_ha": 0.251355,
+      "points_inside_or_on_boundary": 6
+    },
+    "poly-080": {
+      "area_ha": 0.274842,
+      "points_inside_or_on_boundary": 6
+    }
+  },
+  "official_scores_modified": false,
+  "runs": [
+    {
+      "run_id": "A-haiku-low-01",
+      "scenario": "A",
+      "official_A": 14.93,
+      "alt_A": 20.0,
+      "official_B": 24.97,
+      "alt_B": 25.0,
+      "official_C": 20.0,
+      "alt_C": 20.0,
+      "official_total": 94.9,
+      "alt_total": 100.0,
+      "delta_total": 5.1,
+      "included_repaired": "poly-062;poly-080",
+      "wrong_points_alt": 0
+    },
+    {
+      "run_id": "B-sonnet-medium-01",
+      "scenario": "B",
+      "official_A": 20.0,
+      "alt_A": 20.0,
+      "official_B": 25.0,
+      "alt_B": 25.0,
+      "official_C": 20.0,
+      "alt_C": 20.0,
+      "official_total": 100.0,
+      "alt_total": 100.0,
+      "delta_total": 0.0,
+      "included_repaired": "",
+      "wrong_points_alt": 0
+    },
+    {
+      "run_id": "C-codex-sol-low-01",
+      "scenario": "C",
+      "official_A": 20.0,
+      "alt_A": 20.0,
+      "official_B": 24.77,
+      "alt_B": 24.77,
+      "official_C": 20.0,
+      "alt_C": 20.0,
+      "official_total": 94.77,
+      "alt_total": 94.77,
+      "delta_total": 0.0,
+      "included_repaired": "",
+      "wrong_points_alt": 92
+    },
+    {
+      "run_id": "D-haiku-coord-gpt6sol-dev-01",
+      "scenario": "D",
+      "official_A": 20.0,
+      "alt_A": 20.0,
+      "official_B": 25.0,
+      "alt_B": 25.0,
+      "official_C": 20.0,
+      "alt_C": 20.0,
+      "official_total": 95.0,
+      "alt_total": 95.0,
+      "delta_total": 0.0,
+      "included_repaired": "",
+      "wrong_points_alt": 0
+    },
+    {
+      "run_id": "E-haiku-coord-gpt62sol-dev-01",
+      "scenario": "E",
+      "official_A": 20.0,
+      "alt_A": 20.0,
+      "official_B": 24.74,
+      "alt_B": 24.74,
+      "official_C": 20.0,
+      "alt_C": 20.0,
+      "official_total": 99.74,
+      "alt_total": 99.74,
+      "delta_total": 0.0,
+      "included_repaired": "",
+      "wrong_points_alt": 105
+    },
+    {
+      "run_id": "F-opus-medium-01",
+      "scenario": "F",
+      "official_A": 20.0,
+      "alt_A": 20.0,
+      "official_B": 25.0,
+      "alt_B": 25.0,
+      "official_C": 20.0,
+      "alt_C": 20.0,
+      "official_total": 100.0,
+      "alt_total": 100.0,
+      "delta_total": 0.0,
+      "included_repaired": "",
+      "wrong_points_alt": 0
+    },
+    {
+      "run_id": "G-opus-coord-gpt62sol-dev-01",
+      "scenario": "G",
+      "official_A": 20.0,
+      "alt_A": 20.0,
+      "official_B": 25.0,
+      "alt_B": 25.0,
+      "official_C": 20.0,
+      "alt_C": 20.0,
+      "official_total": 100.0,
+      "alt_total": 100.0,
+      "delta_total": 0.0,
+      "included_repaired": "",
+      "wrong_points_alt": 0
+    }
+  ]
+}

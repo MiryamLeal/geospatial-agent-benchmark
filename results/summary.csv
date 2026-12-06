@@ -1,0 +1,8 @@
+scenario,run_id,agent,model,effort,total,A,B,C,D,E,F,wrong_points,dev_seconds,coordination_seconds,runtime_seconds,tests,reproducible,dependencies,deviations
+A,A-haiku-low-01,claude-code,claude-haiku-5-5,low,94.9,14.93,24.97,20.0,10.0,10.0,15.0,12,112.8,,0.162,22/22,True,dynamic_verified,0
+B,B-sonnet-medium-01,claude-code,claude-sonnet-5-5,medium,100.0,20.0,25.0,20.0,10.0,10.0,15.0,0,51.7,,0.125,12/12,True,static_only,1
+C,C-codex-sol-low-01,codex,gpt-6-sol,low,94.77,20.0,24.77,20.0,10.0,10.0,10.0,92,69.4,,0.187,4/4,True,dynamic_verified,0
+D,D-haiku-coord-gpt6sol-dev-01,claude-code+codex,claude-haiku-5-5 (coordinator) + gpt-6-sol (developer),low (coordinator) + low (developer),95.0,20.0,25.0,20.0,10.0,10.0,10.0,0,92.4,25.2,0.116,4/4,True,dynamic_verified,1
+E,E-haiku-coord-gpt62sol-dev-01,claude-code+codex,claude-haiku-5-5 (coordinator) + gpt-6.2-sol (developer),low (coordinator) + medium (developer),99.74,20.0,24.74,20.0,10.0,10.0,15.0,105,131.3,26.0,0.175,5/5,True,static_only,1
+F,F-opus-medium-01,claude-code,claude-opus-5-5,medium,100.0,20.0,25.0,20.0,10.0,10.0,15.0,0,263.3,,0.111,25/25,True,static_only,2
+G,G-opus-coord-gpt62sol-dev-01,claude-code+codex,claude-opus-5-5 (coordinator) + gpt-6.2-sol (developer),medium (coordinator) + medium (developer),100.0,20.0,25.0,20.0,10.0,10.0,15.0,0,156.9,39.4,0.317,5/5,True,static_only,2

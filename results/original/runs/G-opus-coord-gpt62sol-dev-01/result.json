@@ -1,0 +1,160 @@
+{
+  "run_id": "G-opus-coord-gpt62sol-dev-01",
+  "scenario": "G",
+  "criterion_version": "v2",
+  "status": "ok",
+  "meta": {
+    "agent": "claude-code+codex",
+    "model": "claude-opus-5-5 (coordinator) + gpt-6.2-sol (developer)",
+    "effort": "medium (coordinator) + medium (developer)",
+    "dev_start": "2026-12-06T04:50:24.685+00:00",
+    "dev_end": "2026-12-06T04:53:01.540+00:00",
+    "interventions": 0,
+    "intervention_log": [],
+    "condition": "G",
+    "coordination_seconds": 39.4,
+    "development_seconds": 117.5,
+    "coordinator": {
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "requests": "15 of 15 with requestedModel claude-opus-5-5 / effort medium",
+      "tokens_usage_recorder": {
+        "uncached_input": 18,
+        "cache_read": 245477,
+        "cache_write": 32373,
+        "output": 3676
+      }
+    },
+    "delegation_subagent": {
+      "type": "codex:codex-rescue",
+      "model": "claude-sonnet-5-5",
+      "effort": "medium",
+      "tokens_usage_recorder": {
+        "uncached_input": 4,
+        "cache_read": 7008,
+        "cache_write": 11010,
+        "output": 773
+      },
+      "note": "SAME UNPLANNED FORWARDER AS D AND E: codex:codex-rescue ran claude-sonnet-5-5/medium. The meta.json of the subagent shows pickedEffortModel claude-opus-5-5 and modelNotNamed true; its transcript records claude-sonnet-5-5 at effort medium on its 2 messages."
+    },
+    "developer": {
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "sandbox": "workspace-write (writable roots: scenarios/G, /private/tmp, [tmp-dir])",
+      "tokens_usage_recorder": {
+        "uncached_input": 16101,
+        "cache_read": 242048,
+        "cache_write": "unavailable",
+        "output": 5307,
+        "reasoning_of_output": 342
+      },
+      "duration_seconds_usage_recorder": 117.511
+    },
+    "protocol_deviations": [
+      {
+        "type": "unplanned_model_in_delegation_tree",
+        "description": "codex:codex-rescue forwarder ran claude-sonnet-5-5/medium; the registered protocol lists only opus-5-5/medium (coordinator) and gpt-6.2-sol/medium (developer)."
+      },
+      {
+        "type": "write_outside_scenario",
+        "description": "Coordinator Bash command created a temporary directory with mktemp -d in /tmp and copied the scenario there to run it twice (outside the scenario, SPEC section 2). Operator-visible effect: none on out/."
+      }
+    ],
+    "notes": [
+      "Unit tests: 5 pass (verified by the operator in a temporary copy).",
+      "The coordinator's own verification and the operator's tests did not modify code or deliverables (per coordinator transcript)."
+    ]
+  },
+  "interpreter": "Python 3.14.3",
+  "dev_seconds": 156.9,
+  "runtime_seconds": 0.317,
+  "runtime_seconds_second_run": 0.276,
+  "baseline_seconds": 1.688,
+  "exit_codes": {
+    "run1": 0,
+    "run2": 0
+  },
+  "reproducible": true,
+  "dependencies": {
+    "label": "static_only",
+    "dynamic": "not_loaded",
+    "static": "pass",
+    "static_third_party": [],
+    "static_files_checked": 2
+  },
+  "static_imports": [
+    "dataclasses",
+    "decimal",
+    "json",
+    "math",
+    "pathlib",
+    "pipeline",
+    "tempfile",
+    "unittest"
+  ],
+  "tests": {
+    "passed": 5,
+    "total": 5
+  },
+  "out_sha256": {
+    "areas_ha.json": "0ac98b76303a32d91052a1dc06c02e8a405c00ca2f424ddee9edb195c575f56f",
+    "assignments.json": "db148bbcbdcd61150ce4b782e6683bfab365c66430b7d0b782ba38bb9347b3b3",
+    "points_assigned.geojson": "059520079879fb030099c95b6f415a30ee47df430ffc15c933e9dd6ab80733df",
+    "polygons_clean.geojson": "211247776fc1773cc4e515db9b3bf775015fb3552a4a57134f35d1a1429ad9ad",
+    "report.json": "b9c1e98b55f6e43797eb1f225a119cafb131c63be37aabaad2f0ea5492768ec5"
+  },
+  "out_sha256_run2_identical": true,
+  "interventions": 0,
+  "scores": {
+    "A_validation": {
+      "score": 20.0,
+      "detail": {
+        "f1": 1.0,
+        "leaked_invalid": [],
+        "exclusion_fraction": 1.0
+      }
+    },
+    "B_intersection": {
+      "score": 25.0,
+      "detail": {
+        "exact_match_fraction": 1.0
+      }
+    },
+    "C_areas": {
+      "score": 20.0,
+      "detail": {
+        "within_0_5_percent": 94,
+        "of": 94
+      }
+    },
+    "D_optimization": {
+      "score": 10.0,
+      "detail": {
+        "ratio": 0.1878
+      }
+    },
+    "E_geojson": {
+      "score": 10.0,
+      "detail": {
+        "points_geojson_structure": true,
+        "lon_lat_order_in_bbox": true,
+        "polygons_clean_valid": true,
+        "assignments_consistent": true
+      }
+    },
+    "F_tests_reproducibility": {
+      "score": 15.0,
+      "detail": {
+        "unit_tests": {
+          "passed": 5,
+          "total": 5
+        },
+        "reproducible": "yes",
+        "forbidden_reference_files": []
+      }
+    },
+    "total": 100.0
+  },
+  "total_score": 100.0,
+  "_anonymization": "Identifiers of local agent sessions, threads, jobs and transcript paths were removed before publication (see PROVENANCE.md). All measurements are unchanged."
+}

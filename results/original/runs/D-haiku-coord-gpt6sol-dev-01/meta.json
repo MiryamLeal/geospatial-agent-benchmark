@@ -1,0 +1,60 @@
+{
+  "agent": "claude-code+codex",
+  "model": "claude-haiku-5-5 (coordinator) + gpt-6-sol (developer)",
+  "effort": "low (coordinator) + low (developer)",
+  "dev_start": "2026-12-06T04:14:46.529+00:00",
+  "dev_end": "2026-12-06T04:16:18.970+00:00",
+  "interventions": 0,
+  "intervention_log": [],
+  "condition": "D",
+  "coordination_seconds": 25.2,
+  "development_seconds": 67.2,
+  "coordinator": {
+    "model": "claude-haiku-5-5",
+    "effort": "low",
+    "tokens": {
+      "uncached_input": 12,
+      "cache_read": 160654,
+      "cache_write": 28967,
+      "output": 3341
+    }
+  },
+  "delegation_subagent": {
+    "type": "codex:codex-rescue",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "tokens": {
+      "uncached_input": 4,
+      "cache_read": 7247,
+      "cache_write": 10787,
+      "output": 866
+    },
+    "in_usage_recorder": false,
+    "note": "not in the registered protocol: the forwarding subagent ran claude-sonnet-5-5/medium although the coordinator was haiku/low"
+  },
+  "developer": {
+    "model": "gpt-6-sol",
+    "effort": "low",
+    "sandbox": "workspace-write",
+    "tokens": {
+      "uncached_input": 7908,
+      "cache_read": 97408,
+      "cache_write": "unavailable",
+      "output": 3385,
+      "reasoning_of_output": 95
+    }
+  },
+  "protocol_deviations": [
+    {
+      "type": "unplanned_model_in_delegation_tree",
+      "description": "The codex:codex-rescue subagent ran claude-sonnet-5-5 at medium effort; the registered protocol only lists haiku/low (coordinator) and gpt-6-sol/low (developer)."
+    }
+  ],
+  "excluded": [
+    {
+      "incident": "I1",
+      "reason": "accidental task from the plugin help command (INCIDENTS.md I1)"
+    }
+  ],
+  "_anonymization": "Identifiers of local agent sessions, threads, jobs and transcript paths were removed before publication (see PROVENANCE.md). All measurements are unchanged."
+}

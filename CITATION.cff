@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it using the metadata below."
+title: "The Token Games: A Geospatial AI Agent Benchmark"
+type: software
+authors:
+  - family-names: "Leal Ponce"
+    given-names: "Miryam Jael"
+version: "0.1.0"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/MiryamLeal/geospatial-agent-benchmark"
+url: "https://github.com/MiryamLeal/geospatial-agent-benchmark"
+keywords:
+  - benchmark
+  - geospatial
+  - AI agents
+  - coding agents
+  - reproducibility
+abstract: >-
+  An exploratory benchmark that compares single and coordinated AI coding-agent
+  configurations on one controlled geospatial task (polygon validation, point-in-polygon with exact
+  boundary semantics, equal-area surface computation, GeoJSON export, tests). The evaluation of the archived solutions is reproducible; the original agent sessions
+  are not. Code is MIT; data, results and documentation are CC BY 4.0. Results are single-run observations, not general conclusions.

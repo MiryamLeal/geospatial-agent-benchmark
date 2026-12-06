@@ -1,0 +1,38 @@
+{
+  "agent": "claude-code",
+  "model": "claude-sonnet-5-5",
+  "effort": "medium",
+  "dev_start": "2026-12-06T03:58:33.945+00:00",
+  "dev_end": "2026-12-06T03:59:25.635+00:00",
+  "interventions": 0,
+  "intervention_log": [],
+  "condition": "B",
+  "protocol_deviations": [
+    {
+      "type": "accidental_message_before_common_prompt",
+      "description": "The launch command was sent as a chat message before the common prompt. The model replied that it had no task (149 output tokens, one assistant message).",
+      "window_utc": [
+        "2026-12-06T03:56:32.380+00:00",
+        "2026-12-06T03:56:34.704+00:00"
+      ],
+      "excluded_from_dev_seconds": true
+    }
+  ],
+  "consumption_split": {
+    "accidental_segment": {
+      "messages": 1,
+      "uncached_input": 2,
+      "cache_read": 12996,
+      "cache_write": 20182,
+      "output": 149
+    },
+    "task_segment": {
+      "messages": 5,
+      "uncached_input": 12,
+      "cache_read": 183007,
+      "cache_write": 11241,
+      "output": 8390
+    }
+  },
+  "_anonymization": "Identifiers of local agent sessions, threads, jobs and transcript paths were removed before publication (see PROVENANCE.md). All measurements are unchanged."
+}

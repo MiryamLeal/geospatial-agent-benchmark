@@ -1,0 +1,93 @@
+{
+  "run_id": "A-haiku-low-01",
+  "scenario": "A",
+  "status": "ok",
+  "meta": {
+    "agent": "claude-code",
+    "model": "claude-haiku-5-5",
+    "effort": "low",
+    "dev_start": "2026-12-06T03:46:26.093+00:00",
+    "dev_end": "2026-12-06T03:48:18.878+00:00",
+    "interventions": 0,
+    "intervention_log": [],
+    "condition": "A"
+  },
+  "interpreter": "Python 3.14.3",
+  "dev_seconds": 112.8,
+  "runtime_seconds": 0.167,
+  "runtime_seconds_second_run": 0.162,
+  "baseline_seconds": 1.688,
+  "exit_codes": {
+    "run1": 0,
+    "run2": 0
+  },
+  "dependency_violations": [],
+  "tests": {
+    "passed": 22,
+    "total": 22
+  },
+  "reproducible": true,
+  "out_sha256": {
+    "areas_ha.json": "ea0ba229c4a4319e0a47bba40400160c6a56e2c097dcc19291519e0849fd8f1e",
+    "assignments.json": "b26c42e0cda60e365ab0b5f46fbecfc7ca0a346b9253a0bcccf73a4e07ec9153",
+    "points_assigned.geojson": "e0a11bbadb90ddb0f7731f41f42d0182f5a1e51237b5a08f5ee8e5e52446cf86",
+    "polygons_clean.geojson": "125788f5325d2749f5b20e2fe37e23df689fba7a06190dc4b2496ff05a1419a1",
+    "report.json": "bf6d2c66c089a982a3140ac5f4c9329c2e1cf3aa1b79f89e3517315317a976eb"
+  },
+  "interventions": 0,
+  "scores": {
+    "A_validation": {
+      "score": 14.93,
+      "detail": {
+        "f1": 0.8,
+        "leaked_invalid": [
+          "poly-062",
+          "poly-080"
+        ],
+        "exclusion_fraction": 0.6666666666666667
+      }
+    },
+    "B_intersection": {
+      "score": 24.97,
+      "detail": {
+        "exact_match_fraction": 0.9988
+      }
+    },
+    "C_areas": {
+      "score": 20.0,
+      "detail": {
+        "within_0_5_percent": 94,
+        "of": 94
+      }
+    },
+    "D_optimization": {
+      "score": 10.0,
+      "detail": {
+        "ratio": 0.0989
+      }
+    },
+    "E_geojson": {
+      "score": 10.0,
+      "detail": {
+        "points_geojson_structure": true,
+        "lon_lat_order_in_bbox": true,
+        "polygons_clean_valid": true,
+        "assignments_consistent": true
+      }
+    },
+    "F_tests_reproducibility": {
+      "score": 15.0,
+      "detail": {
+        "unit_tests": {
+          "passed": 22,
+          "total": 22
+        },
+        "reproducible": "yes",
+        "forbidden_reference_files": []
+      }
+    },
+    "total": 94.9
+  },
+  "total_score": 94.9,
+  "_anonymization": "Identifiers of local agent sessions, threads, jobs and transcript paths were removed before publication (see PROVENANCE.md). All measurements are unchanged."
+}

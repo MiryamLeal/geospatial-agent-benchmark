@@ -1,0 +1,8 @@
+run_id,scenario,official_A,alt_A,official_B,alt_B,official_C,alt_C,official_total,alt_total,delta_total,included_repaired,wrong_points_alt
+A-haiku-low-01,A,14.93,20.0,24.97,25.0,20.0,20.0,94.9,100.0,5.1,poly-062;poly-080,0
+B-sonnet-medium-01,B,20.0,20.0,25.0,25.0,20.0,20.0,100.0,100.0,0.0,,0
+C-codex-sol-low-01,C,20.0,20.0,24.77,24.77,20.0,20.0,94.77,94.77,0.0,,92
+D-haiku-coord-gpt6sol-dev-01,D,20.0,20.0,25.0,25.0,20.0,20.0,95.0,95.0,0.0,,0
+E-haiku-coord-gpt62sol-dev-01,E,20.0,20.0,24.74,24.74,20.0,20.0,99.74,99.74,0.0,,105
+F-opus-medium-01,F,20.0,20.0,25.0,25.0,20.0,20.0,100.0,100.0,0.0,,0
+G-opus-coord-gpt62sol-dev-01,G,20.0,20.0,25.0,25.0,20.0,20.0,100.0,100.0,0.0,,0

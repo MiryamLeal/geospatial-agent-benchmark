@@ -1,0 +1,155 @@
+{
+  "run_id": "D-haiku-coord-gpt6sol-dev-01",
+  "scenario": "D",
+  "criterion_version": "v2",
+  "status": "ok",
+  "meta": {
+    "agent": "claude-code+codex",
+    "model": "claude-haiku-5-5 (coordinator) + gpt-6-sol (developer)",
+    "effort": "low (coordinator) + low (developer)",
+    "dev_start": "2026-12-06T04:14:46.529+00:00",
+    "dev_end": "2026-12-06T04:16:18.970+00:00",
+    "interventions": 0,
+    "intervention_log": [],
+    "condition": "D",
+    "coordination_seconds": 25.2,
+    "development_seconds": 67.2,
+    "coordinator": {
+      "model": "claude-haiku-5-5",
+      "effort": "low",
+      "tokens": {
+        "uncached_input": 12,
+        "cache_read": 160654,
+        "cache_write": 28967,
+        "output": 3341
+      }
+    },
+    "delegation_subagent": {
+      "type": "codex:codex-rescue",
+      "model": "claude-sonnet-5-5",
+      "effort": "medium",
+      "tokens": {
+        "uncached_input": 4,
+        "cache_read": 7247,
+        "cache_write": 10787,
+        "output": 866
+      },
+      "in_usage_recorder": false,
+      "note": "not in the registered protocol: the forwarding subagent ran claude-sonnet-5-5/medium although the coordinator was haiku/low"
+    },
+    "developer": {
+      "model": "gpt-6-sol",
+      "effort": "low",
+      "sandbox": "workspace-write",
+      "tokens": {
+        "uncached_input": 7908,
+        "cache_read": 97408,
+        "cache_write": "unavailable",
+        "output": 3385,
+        "reasoning_of_output": 95
+      }
+    },
+    "protocol_deviations": [
+      {
+        "type": "unplanned_model_in_delegation_tree",
+        "description": "The codex:codex-rescue subagent ran claude-sonnet-5-5 at medium effort; the registered protocol only lists haiku/low (coordinator) and gpt-6-sol/low (developer)."
+      }
+    ],
+    "excluded": [
+      {
+        "incident": "I1",
+        "reason": "accidental task from the plugin help command (INCIDENTS.md I1)"
+      }
+    ]
+  },
+  "interpreter": "Python 3.14.3",
+  "dev_seconds": 92.4,
+  "runtime_seconds": 0.116,
+  "runtime_seconds_second_run": 0.115,
+  "baseline_seconds": 1.688,
+  "exit_codes": {
+    "run1": 0,
+    "run2": 0
+  },
+  "reproducible": true,
+  "dependencies": {
+    "label": "dynamic_verified",
+    "dynamic": "verified",
+    "static": "pass",
+    "static_third_party": [],
+    "static_files_checked": 2
+  },
+  "static_imports": [
+    "json",
+    "math",
+    "pathlib",
+    "solution",
+    "tempfile",
+    "unittest"
+  ],
+  "tests": {
+    "passed": 4,
+    "total": 4
+  },
+  "out_sha256": {
+    "areas_ha.json": "660565322b2c671c48dd5eb2d6363dff1ec6a225f7c5c3d6955a66d8fec59c50",
+    "assignments.json": "db148bbcbdcd61150ce4b782e6683bfab365c66430b7d0b782ba38bb9347b3b3",
+    "points_assigned.geojson": "1ce9e1f607445ad1bcdbfce1904cf8ba5cfd307a0c3022f2531f39c95eb29043",
+    "polygons_clean.geojson": "5676547bc8aafe4585f86b44ef3c29614b6eb3a71a81c023f9572ee4e0910c17",
+    "report.json": "b9c1e98b55f6e43797eb1f225a119cafb131c63be37aabaad2f0ea5492768ec5"
+  },
+  "out_sha256_run2_identical": true,
+  "interventions": 0,
+  "scores": {
+    "A_validation": {
+      "score": 20.0,
+      "detail": {
+        "f1": 1.0,
+        "leaked_invalid": [],
+        "exclusion_fraction": 1.0
+      }
+    },
+    "B_intersection": {
+      "score": 25.0,
+      "detail": {
+        "exact_match_fraction": 1.0
+      }
+    },
+    "C_areas": {
+      "score": 20.0,
+      "detail": {
+        "within_0_5_percent": 94,
+        "of": 94
+      }
+    },
+    "D_optimization": {
+      "score": 10.0,
+      "detail": {
+        "ratio": 0.0687
+      }
+    },
+    "E_geojson": {
+      "score": 10.0,
+      "detail": {
+        "points_geojson_structure": true,
+        "lon_lat_order_in_bbox": true,
+        "polygons_clean_valid": true,
+        "assignments_consistent": true
+      }
+    },
+    "F_tests_reproducibility": {
+      "score": 10.0,
+      "detail": {
+        "unit_tests": {
+          "passed": 4,
+          "total": 4
+        },
+        "reproducible": "yes",
+        "forbidden_reference_files": []
+      }
+    },
+    "total": 95.0
+  },
+  "total_score": 95.0,
+  "_anonymization": "Identifiers of local agent sessions, threads, jobs and transcript paths were removed before publication (see PROVENANCE.md). All measurements are unchanged."
+}

@@ -1,0 +1,35 @@
+.[tmp-dir]:44: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpyx5w0ick/areas_ha.json'>
+  res.append({n: open(os.path.join(d, n), "rb").read() for n in sorted(os.listdir(d))})
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[tmp-dir]:44: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpyx5w0ick/assignments.json'>
+  res.append({n: open(os.path.join(d, n), "rb").read() for n in sorted(os.listdir(d))})
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[tmp-dir]:44: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpyx5w0ick/points_assigned.geojson'>
+  res.append({n: open(os.path.join(d, n), "rb").read() for n in sorted(os.listdir(d))})
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[tmp-dir]:44: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpyx5w0ick/polygons_clean.geojson'>
+  res.append({n: open(os.path.join(d, n), "rb").read() for n in sorted(os.listdir(d))})
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[tmp-dir]:44: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpyx5w0ick/report.json'>
+  res.append({n: open(os.path.join(d, n), "rb").read() for n in sorted(os.listdir(d))})
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[tmp-dir]:44: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpgidpjzfr/areas_ha.json'>
+  res.append({n: open(os.path.join(d, n), "rb").read() for n in sorted(os.listdir(d))})
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[tmp-dir]:44: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpgidpjzfr/assignments.json'>
+  res.append({n: open(os.path.join(d, n), "rb").read() for n in sorted(os.listdir(d))})
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[tmp-dir]:44: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpgidpjzfr/points_assigned.geojson'>
+  res.append({n: open(os.path.join(d, n), "rb").read() for n in sorted(os.listdir(d))})
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[tmp-dir]:44: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpgidpjzfr/polygons_clean.geojson'>
+  res.append({n: open(os.path.join(d, n), "rb").read() for n in sorted(os.listdir(d))})
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[tmp-dir]:44: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpgidpjzfr/report.json'>
+  res.append({n: open(os.path.join(d, n), "rb").read() for n in sorted(os.listdir(d))})
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...........
+----------------------------------------------------------------------
+Ran 12 tests in 0.004s
+
+OK

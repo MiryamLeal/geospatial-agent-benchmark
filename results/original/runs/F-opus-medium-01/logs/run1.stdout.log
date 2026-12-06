@@ -1,0 +1,9 @@
+polygons: 94 valid, 6 invalid
+  invalid poly-029: ring self-intersects
+  invalid poly-031: ring self-intersects
+  invalid poly-062: ring not closed
+  invalid poly-063: ring self-intersects
+  invalid poly-080: ring not closed
+  invalid poly-090: ring has fewer than 4 positions
+points: 10000 total, 1789 inside at least one polygon
+outputs written to out

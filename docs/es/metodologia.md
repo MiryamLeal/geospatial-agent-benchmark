@@ -1,0 +1,12 @@
+# Metodología (resumen en español)
+
+Versión completa en inglés: [../methodology.md](../methodology.md).
+
+- **Tarea.** Dataset sintético (100 polígonos, 10.000 puntos, semilla `20261205`): 6 polígonos inválidos (3 autointersecciones, 2 anillos abiertos, 1 con pocas posiciones), 10 copias solapadas y 800 puntos exactamente en vértices o puntos medios de aristas. Instrucción única: [`spec/SPEC.md`](../../spec/SPEC.md).
+- **Condiciones.** Siete configuraciones, **una ejecución cada una**: individuales (A Haiku/low, B Sonnet/medium, C Codex gpt-6-sol/low, F Opus/medium) y parejas coordinador Claude → desarrollador Codex (D, E, G). Estudio exploratorio con aislamiento parcial. Los coordinadores de D, E y G recibieron además instrucciones adicionales de delegación y supervisión (el desarrollador recibió la especificación); los agentes individuales no, así que las condiciones no son equivalentes en instrucciones.
+- **Verdad de referencia.** Aritmética racional exacta, independiente de los participantes; áreas con proyección acimutal equivalente de Lambert esférica. Se regenera desde el generador y se comprueba que los fixtures coinciden byte a byte.
+- **Puntuación.** Rúbrica de 100 puntos en seis bloques ([rúbrica](../rubric.es.md)). El tiempo se mide frente a una línea base ingenua en la misma máquina.
+- **Arnés.** Verifica entradas e instrucciones; detecta material de referencia; ejecuta `run.sh` dos veces en copias limpias con entorno depurado; compara salidas byte a byte; ejecuta las pruebas del participante; comprueba dependencias (guardia dinámica + análisis estático AST, este último solo evidencia parcial); puntúa.
+- **Criterios v1 y v2.** v1 exigía que la guardia de dependencias se cargara para considerar reproducible una ejecución; `python3 -I` ignora `PYTHONPATH`, así que B quedó mal marcada (95,0 en lugar de 100,0). v2 (todas las puntuaciones publicadas) corrige esto. **La corrección se hizo después de ver los resultados** y solo afecta al bloque F de B.
+- **Procedencia de las mediciones.** Puntuaciones, pruebas, reproducibilidad y dependencias: reproducibles por terceros (`make verify`). Tiempos de `run.sh`: específicos de la máquina. Tiempos de desarrollo y tokens: provienen de registros locales privados; **no** reproducibles.
+- **Anonimización.** Se eliminaron identificadores de sesión, hilo, trabajo y transcripciones y rutas locales; las mediciones, desviaciones, incidentes y correcciones no cambian ([PROVENANCE.md](../../PROVENANCE.md)).

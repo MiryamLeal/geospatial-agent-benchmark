@@ -1,0 +1,59 @@
+# Bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Regenerable artefacts (see docs/reproducing.md)
+build/
+results/local/
+workspace/
+*.egg-info/
+dist/
+
+# Temporary and editor files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Credentials, keys and authentication state (never commit)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+auth.json
+credentials*.json
+*secret*
+*.token
+.netrc
+.npmrc
+.pypirc
+
+# Local databases and agent session data (private; raw logs are never published)
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.jsonl
+.claude/
+.claude-*/
+.codex/

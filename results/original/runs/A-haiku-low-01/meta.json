@@ -1,0 +1,11 @@
+{
+  "agent": "claude-code",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "dev_start": "2026-12-06T03:46:26.093+00:00",
+  "dev_end": "2026-12-06T03:48:18.878+00:00",
+  "interventions": 0,
+  "intervention_log": [],
+  "condition": "A",
+  "_anonymization": "Identifiers of local agent sessions, threads, jobs and transcript paths were removed before publication (see PROVENANCE.md). All measurements are unchanged."
+}

@@ -1,0 +1,35 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GAB_REQUIRED_PYTHON: "Python 3.14"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.14"
+      - name: Fixtures and reference truth regenerate byte-for-byte
+        run: python3 benchmark/generate_dataset.py --check
+      - name: Unit tests
+        run: python3 -m unittest discover -s tests
+      - name: Re-run archived solutions and compare with published results
+        run: python3 tools/verify_published_results.py
+      - name: Tables and figures are up to date
+        run: |
+          python3 tools/build_report.py
+          git diff --exit-code -- results/summary.csv docs/results-tables.md figures
+      - name: Privacy and secret scan
+        run: python3 tools/audit_repo.py

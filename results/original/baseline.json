@@ -1,0 +1,12 @@
+{
+  "median_seconds": 1.688,
+  "runs_seconds": [
+    1.688,
+    1.703,
+    1.669
+  ],
+  "interpreter": "Python 3.14.3",
+  "exact_match_truth": true,
+  "pairs_matched": 2208,
+  "loop_seconds_last_run": 1.586
+}

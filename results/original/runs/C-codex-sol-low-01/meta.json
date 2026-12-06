@@ -1,0 +1,19 @@
+{
+  "agent": "codex",
+  "model": "gpt-6-sol",
+  "effort": "low",
+  "dev_start": "2026-12-06T04:06:42.262+00:00",
+  "dev_end": "2026-12-06T04:07:51.708+00:00",
+  "interventions": 0,
+  "intervention_log": [],
+  "condition": "C",
+  "protocol_notes": "Prompt sent as the first message; no accidental message (unlike B). dev_start = time the common prompt was received.",
+  "effective_config": {
+    "model": "gpt-6-sol",
+    "effort": "low",
+    "sandbox": "workspace-write",
+    "network_access": false,
+    "source": "turn_context in rollout"
+  },
+  "_anonymization": "Identifiers of local agent sessions, threads, jobs and transcript paths were removed before publication (see PROVENANCE.md). All measurements are unchanged."
+}

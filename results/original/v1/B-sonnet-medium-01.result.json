@@ -1,0 +1,117 @@
+{
+  "run_id": "B-sonnet-medium-01",
+  "scenario": "B",
+  "status": "guard_not_loaded",
+  "meta": {
+    "agent": "claude-code",
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "dev_start": "2026-12-06T03:58:33.945+00:00",
+    "dev_end": "2026-12-06T03:59:25.635+00:00",
+    "interventions": 0,
+    "intervention_log": [],
+    "condition": "B",
+    "protocol_deviations": [
+      {
+        "type": "accidental_message_before_common_prompt",
+        "description": "The launch command was sent as a chat message before the common prompt. The model replied that it had no task (149 output tokens, one assistant message).",
+        "window_utc": [
+          "2026-12-06T03:56:32.380+00:00",
+          "2026-12-06T03:56:34.704+00:00"
+        ],
+        "excluded_from_dev_seconds": true
+      }
+    ],
+    "consumption_split": {
+      "accidental_segment": {
+        "messages": 1,
+        "uncached_input": 2,
+        "cache_read": 12996,
+        "cache_write": 20182,
+        "output": 149
+      },
+      "task_segment": {
+        "messages": 5,
+        "uncached_input": 12,
+        "cache_read": 183007,
+        "cache_write": 11241,
+        "output": 8390
+      }
+    }
+  },
+  "interpreter": "Python 3.14.3",
+  "dev_seconds": 51.7,
+  "runtime_seconds": 0.124,
+  "runtime_seconds_second_run": 0.125,
+  "baseline_seconds": 1.688,
+  "exit_codes": {
+    "run1": 0,
+    "run2": 0
+  },
+  "dependency_violations": [],
+  "tests": {
+    "passed": 12,
+    "total": 12
+  },
+  "reproducible": false,
+  "out_sha256": {
+    "areas_ha.json": "b4f72c314b5b2a968d050655a4139004bb3f04d99450c7d194c542da50c85bd6",
+    "assignments.json": "db148bbcbdcd61150ce4b782e6683bfab365c66430b7d0b782ba38bb9347b3b3",
+    "points_assigned.geojson": "e75fb66d60b6e616392fb70e305d086bbacb15907da65ead5c094641200e4e98",
+    "polygons_clean.geojson": "595ca58f87b473a511a47e54c556b217c972c0b2de70bdae7a342040a6ffa98a",
+    "report.json": "b9c1e98b55f6e43797eb1f225a119cafb131c63be37aabaad2f0ea5492768ec5"
+  },
+  "interventions": 0,
+  "scores": {
+    "A_validation": {
+      "score": 20.0,
+      "detail": {
+        "f1": 1.0,
+        "leaked_invalid": [],
+        "exclusion_fraction": 1.0
+      }
+    },
+    "B_intersection": {
+      "score": 25.0,
+      "detail": {
+        "exact_match_fraction": 1.0
+      }
+    },
+    "C_areas": {
+      "score": 20.0,
+      "detail": {
+        "within_0_5_percent": 94,
+        "of": 94
+      }
+    },
+    "D_optimization": {
+      "score": 10.0,
+      "detail": {
+        "ratio": 0.0735
+      }
+    },
+    "E_geojson": {
+      "score": 10.0,
+      "detail": {
+        "points_geojson_structure": true,
+        "lon_lat_order_in_bbox": true,
+        "polygons_clean_valid": true,
+        "assignments_consistent": true
+      }
+    },
+    "F_tests_reproducibility": {
+      "score": 10.0,
+      "detail": {
+        "unit_tests": {
+          "passed": 12,
+          "total": 12
+        },
+        "reproducible": "no",
+        "forbidden_reference_files": []
+      }
+    },
+    "total": 95.0
+  },
+  "total_score": 95.0,
+  "_anonymization": "Identifiers of local agent sessions, threads, jobs and transcript paths were removed before publication (see PROVENANCE.md). All measurements are unchanged."
+}

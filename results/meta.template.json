@@ -1,0 +1,12 @@
+{
+  "agent": "claude-code | codex | claude-code+codex | other",
+  "model": "exact model identifier(s) actually used",
+  "effort": "low | medium | high | n/a",
+  "dev_start": "2026-01-01T00:00:00+00:00",
+  "dev_end": "2026-01-01T00:05:00+00:00",
+  "interventions": 0,
+  "intervention_log": [],
+  "condition": "free-form label of the experimental condition",
+  "protocol_deviations": [],
+  "notes": "Do NOT put session ids, local paths, user names or transcript excerpts here."
+}

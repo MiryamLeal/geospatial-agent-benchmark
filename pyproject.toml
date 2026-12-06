@@ -1,0 +1,15 @@
+[project]
+name = "geospatial-agent-benchmark"
+version = "0.1.0"
+description = "The Token Games: A Geospatial AI Agent Benchmark"
+readme = "README.md"
+requires-python = ">=3.14"
+license = { text = "MIT (code); CC-BY-4.0 (data, results, documentation) - see LICENSE and LICENSE-DATA.md" }
+authors = [{ name = "Miryam Jael Leal Ponce" }]
+dependencies = []  # standard library only, by design
+
+[project.urls]
+Repository = "https://github.com/MiryamLeal/geospatial-agent-benchmark"
+
+[tool.gab]
+official-python = "3.14.3"

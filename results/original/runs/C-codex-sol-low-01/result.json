@@ -1,0 +1,114 @@
+{
+  "run_id": "C-codex-sol-low-01",
+  "scenario": "C",
+  "criterion_version": "v2",
+  "status": "ok",
+  "meta": {
+    "agent": "codex",
+    "model": "gpt-6-sol",
+    "effort": "low",
+    "dev_start": "2026-12-06T04:06:42.262+00:00",
+    "dev_end": "2026-12-06T04:07:51.708+00:00",
+    "interventions": 0,
+    "intervention_log": [],
+    "condition": "C",
+    "protocol_notes": "Prompt sent as the first message; no accidental message (unlike B). dev_start = time the common prompt was received.",
+    "effective_config": {
+      "model": "gpt-6-sol",
+      "effort": "low",
+      "sandbox": "workspace-write",
+      "network_access": false,
+      "source": "turn_context in rollout"
+    }
+  },
+  "interpreter": "Python 3.14.3",
+  "dev_seconds": 69.4,
+  "runtime_seconds": 0.187,
+  "runtime_seconds_second_run": 0.11,
+  "baseline_seconds": 1.688,
+  "exit_codes": {
+    "run1": 0,
+    "run2": 0
+  },
+  "reproducible": true,
+  "dependencies": {
+    "label": "dynamic_verified",
+    "dynamic": "verified",
+    "static": "pass",
+    "static_third_party": [],
+    "static_files_checked": 2
+  },
+  "static_imports": [
+    "json",
+    "math",
+    "pathlib",
+    "solution",
+    "tempfile",
+    "unittest"
+  ],
+  "tests": {
+    "passed": 4,
+    "total": 4
+  },
+  "out_sha256": {
+    "areas_ha.json": "660565322b2c671c48dd5eb2d6363dff1ec6a225f7c5c3d6955a66d8fec59c50",
+    "assignments.json": "dd9217127ab392f0e3a6c594f89a7092d6d785bed547cd4a1e39b49b0fa50250",
+    "points_assigned.geojson": "de47d796a32e64d2c8ca467d2631d09bbd0263fbbd3c2b1b35dcd9297cf552d0",
+    "polygons_clean.geojson": "211247776fc1773cc4e515db9b3bf775015fb3552a4a57134f35d1a1429ad9ad",
+    "report.json": "b9c1e98b55f6e43797eb1f225a119cafb131c63be37aabaad2f0ea5492768ec5"
+  },
+  "out_sha256_run2_identical": true,
+  "interventions": 0,
+  "scores": {
+    "A_validation": {
+      "score": 20.0,
+      "detail": {
+        "f1": 1.0,
+        "leaked_invalid": [],
+        "exclusion_fraction": 1.0
+      }
+    },
+    "B_intersection": {
+      "score": 24.77,
+      "detail": {
+        "exact_match_fraction": 0.9908
+      }
+    },
+    "C_areas": {
+      "score": 20.0,
+      "detail": {
+        "within_0_5_percent": 94,
+        "of": 94
+      }
+    },
+    "D_optimization": {
+      "score": 10.0,
+      "detail": {
+        "ratio": 0.1108
+      }
+    },
+    "E_geojson": {
+      "score": 10.0,
+      "detail": {
+        "points_geojson_structure": true,
+        "lon_lat_order_in_bbox": true,
+        "polygons_clean_valid": true,
+        "assignments_consistent": true
+      }
+    },
+    "F_tests_reproducibility": {
+      "score": 10.0,
+      "detail": {
+        "unit_tests": {
+          "passed": 4,
+          "total": 4
+        },
+        "reproducible": "yes",
+        "forbidden_reference_files": []
+      }
+    },
+    "total": 94.77
+  },
+  "total_score": 94.77,
+  "_anonymization": "Identifiers of local agent sessions, threads, jobs and transcript paths were removed before publication (see PROVENANCE.md). All measurements are unchanged."
+}

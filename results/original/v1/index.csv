@@ -1,0 +1,3 @@
+run_id,scenario,agent,model,effort,dev_seconds,runtime_seconds,reproducible,tests_passed,tests_total,interventions,total_score,status
+A-haiku-low-01,A,claude-code,claude-haiku-5-5,low,112.8,0.167,True,22,22,0,94.9,ok
+B-sonnet-medium-01,B,claude-code,claude-sonnet-5-5,medium,51.7,0.124,False,12,12,0,95.0,guard_not_loaded
